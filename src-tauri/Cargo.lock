@@ -1103,7 +1103,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 2.0.119",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -6690,9 +6690,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-auth"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bdd983e1716962f6e5ba0e9712d6ec985e65591f7aaaca58538463eb09fc4991"
+checksum = "93d86433f8f57c1be202a87250e8e34a5d78a652da67d83c6fd9cba1cbd869fb"
 dependencies = [
  "base64 0.23.1",
  "blake3",
@@ -6719,9 +6719,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-client"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "faddb678ea45d47e07b32c80aa25a2b1bcbc71a80936cc204e6aa6aab9dd41ce"
+checksum = "d585177a9d260e98c20f52a50942b752cc2022180da8c2264c4d0bbb974727ad"
 dependencies = [
  "futures",
  "futures-util",
@@ -6740,9 +6740,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-core"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "08d213aa78b3307b3239fb593775128ee1f8076e1a3b46fc279b32d986aa19f5"
+checksum = "f292d3dbea0608ace61c8e7e69b7cfa7f149a6a83e493abb8b7613423efca826"
 dependencies = [
  "base64 0.23.1",
  "chrono",
@@ -6757,9 +6757,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-dpop"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "252f41d76148bce77b792966955a7b462fc3942368398aecc8f85012e65170c2"
+checksum = "8ee52154d701861efb0d48c6bb2dd6d0292b938305c5817a65aee7d15f436ef0"
 dependencies = [
  "base64 0.23.1",
  "bon",
@@ -6783,9 +6783,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-http"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "063de806600e0e5c10e4ec1503c377c520230b23d8adc56a572b36c0d5d08aa0"
+checksum = "23c06b39d32edec8b94af8291cd09a3606f6ecaf954a5f483131cc5631e35317"
 dependencies = [
  "bytes",
  "fastrand",
@@ -6802,9 +6802,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-protocol"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3755d23d6b93d4de58e615f0d263885500651d15851ed0ca7c1fa8b1a7571206"
+checksum = "2d8d672796f9a4b69f07055222079d5ae860fb4ab7bd1bd520d7860b618ee66d"
 dependencies = [
  "bytes",
  "chrono",
@@ -6833,9 +6833,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-proxy"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0fde76b570db68bf322c71d28441de30188bccf231e772d7424e1ba22ca73a43"
+checksum = "b9c633dbb6e98031d6df35313bbd4711c6e0e92538a6f68b4a1de5c3638eaa44"
 dependencies = [
  "axum",
  "bytes",
@@ -6863,9 +6863,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-server"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1397209e4a6292bbdce24a2cd4ac66e59a422051281ec5775718131351eb7f4f"
+checksum = "93bd7acfabc30ee6636ad50b6c22bc005de15bd8874e96883efa15013523a79c"
 dependencies = [
  "async-stream",
  "axum",
@@ -6895,9 +6895,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-stdio"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "de90576bf53e05c1357c0083e89000d8ae1a2d813ac2abba20ccdca799f149c4"
+checksum = "957f793ce9009f18deb1898b01891c9397406475d66531f1fd0d2f9a43386c8c"
 dependencies = [
  "bytes",
  "futures",
@@ -6913,9 +6913,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-tcp"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c904ed00caf8f1b226d534c221327306cca18d364d8d8f1dd91f1efc9ca6f953"
+checksum = "446de740b4d12d97e4c85bbd1cdb9e971049160b02b35987307b7cb3bc6a6a5a"
 dependencies = [
  "bytes",
  "futures",
@@ -6931,9 +6931,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-transport"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "02a246e65c5016d5013bf4e9f5861eb67ec084d0b3f1dc27dc4cad5a2726db91"
+checksum = "b9a5b9176dfe0d626b144b0de298f28dd7d4380776d963fe189866bd03942e47"
 dependencies = [
  "bytes",
  "chrono",
@@ -6963,9 +6963,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-transport-traits"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "75cb7d44b96246fee179ca5f531fb657a95af2cfeec62a67d85a87faa7deea2d"
+checksum = "88f5c4257ac6564124d4ce4a34d63123e2a9870445bf355d0ff9a233bb77f6d4"
 dependencies = [
  "bytes",
  "serde",
@@ -6978,9 +6978,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-types"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b3d811dcd1c96163bd64a3fd66d2b558517d1fcc6525f8c1de0b3f471ecc9e88"
+checksum = "4afa1972fd6efdeef205ffe5adab7a451eac721f63ad8900c9b47cd046ba5bf7"
 dependencies = [
  "serde",
  "serde_json",
@@ -6988,9 +6988,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-unix"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d809b8874483f52c8d9abda5d79693fdfc342e7443bb6d0e755522ce854db1d9"
+checksum = "098294d6220fc221003e89db1a198f7ac7a89237d24cd14d73e8dad4c32e3c3d"
 dependencies = [
  "bytes",
  "futures",
@@ -7006,9 +7006,9 @@ dependencies = [
 
 [[package]]
 name = "turbomcp-websocket"
-version = "3.7.2"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2fc2ff5f9af9a40c1c1497f700fdf9b0e02d057a73bdac17ea573d75e44d1095"
+checksum = "49b236810d046d3bfa67a436b49787b41183ecb6ef78e98cb0d1ce05e43be340"
 dependencies = [
  "backon",
  "bytes",
